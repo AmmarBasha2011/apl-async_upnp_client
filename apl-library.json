@@ -1,20 +1,20 @@
 {
-  "name": "async_upnp_client",
-  "package": "async_upnp_client",
-  "version": "1.0.0",
-  "title": "مكتبة async_upnp_client — مكتبة async_upnp_client للغة APL للغة APL",
-  "description": "مكتبة async_upnp_client للغة APL. كلمات عربية للغة APL تلف حزمة async_upnp_client.",
-  "entry": "async_upnp_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "async_upnp_client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "async_upnp_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-async_upnp_client"
+ "name": "async_upnp_client",
+ "package": "async_upnp_client",
+ "version": "1.0.0",
+ "title": "مكتبة async_upnp_client للغة APL",
+ "description": "مكتبة async_upnp_client للغة APL. كلمات عربية للغة APL تلف حزمة async_upnp_client.",
+ "entry": "async_upnp_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "async_upnp_client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "async_upnp_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-async_upnp_client"
 }
