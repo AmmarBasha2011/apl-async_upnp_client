@@ -3,7 +3,7 @@
  "package": "async_upnp_client",
  "version": "1.0.0",
  "title": "مكتبة async_upnp_client للغة APL",
- "description": "مكتبة async_upnp_client للغة APL. كلمات عربية للغة APL تلف حزمة async_upnp_client.",
+ "description": "عميل UPnP غير متزامن بأسماء عربية: الاستماع لإعلانات SSDP وتشغيله وإيقافه.",
  "entry": "async_upnp_client_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
